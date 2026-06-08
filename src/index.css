@@ -1,0 +1,40 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+body{
+  font-family: "Poppins", sans-serif;
+
+  background: linear-gradient(
+    135deg,
+    #0f172a,
+    #1e293b,
+    #334155
+  );
+
+  min-height:100vh;
+
+  color:white;
+}
+
+a{
+  text-decoration:none;
+}
+input::placeholder,
+textarea::placeholder {
+  color: #c7c7c8;
+}
+
+.add-expense-btn {
+  transition: all 0.3s ease;
+}
+
+.add-expense-btn:hover {
+  transform: translateY(-4px) scale(1.02);
+
+  box-shadow:
+    0 15px 30px rgba(59,130,246,0.45);
+}
